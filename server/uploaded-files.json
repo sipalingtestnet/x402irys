@@ -1,0 +1,50 @@
+[
+  {
+    "id": "FP9jpRh7y1DdEyhWxPdcV8sxFu5NVTxCTzBQMtkeZGx1",
+    "fileName": "all-characters.avif",
+    "fileSize": 46368,
+    "fileSizeMB": 0.0442,
+    "contentType": "image/avif",
+    "uploadedBy": "0xfaf51f961107fa8cc7c968c344c34c744fa5b117",
+    "uploadedAt": "2025-10-31T14:20:40.479Z",
+    "url": "https://gateway.irys.xyz/FP9jpRh7y1DdEyhWxPdcV8sxFu5NVTxCTzBQMtkeZGx1",
+    "pricing": {
+      "irysPrice": 0.003155730230937,
+      "finalPriceUsd": 0.00331351674248385,
+      "amountDeducted": 0.00331351674248385,
+      "markupPercent": 5
+    }
+  },
+  {
+    "id": "DFd2i8D1VXy9134afJeCj1yLnFXVCchLvDXxsipS65dm",
+    "fileName": "all-characters.avif",
+    "fileSize": 46368,
+    "fileSizeMB": 0.0442,
+    "contentType": "image/avif",
+    "uploadedBy": "0xfaf51f961107fa8cc7c968c344c34c744fa5b117",
+    "uploadedAt": "2025-10-31T14:25:24.189Z",
+    "url": "https://gateway.irys.xyz/DFd2i8D1VXy9134afJeCj1yLnFXVCchLvDXxsipS65dm",
+    "pricing": {
+      "irysPrice": 0.0040492542076252715,
+      "finalPriceUsd": 0.004251716918006535,
+      "amountDeducted": 0.004251716918006535,
+      "markupPercent": 5
+    }
+  },
+  {
+    "id": "7oEajGUDCSn4JQofUCsbyf3sjgpqJy6k2hLgmeyy5NzD",
+    "fileName": "spicenet_logo_1740112919.webp",
+    "fileSize": 17426,
+    "fileSizeMB": 0.0166,
+    "contentType": "image/webp",
+    "uploadedBy": "0xfaf51f961107fa8cc7c968c344c34c744fa5b117",
+    "uploadedAt": "2025-10-31T14:42:04.081Z",
+    "url": "https://gateway.irys.xyz/7oEajGUDCSn4JQofUCsbyf3sjgpqJy6k2hLgmeyy5NzD",
+    "pricing": {
+      "irysPrice": 0.004050116773888395,
+      "finalPriceUsd": 0.0042526226125828145,
+      "amountDeducted": 0.0042526226125828145,
+      "markupPercent": 5
+    }
+  }
+]

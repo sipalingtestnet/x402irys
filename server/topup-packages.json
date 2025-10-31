@@ -1,0 +1,35 @@
+{
+  "packages": [
+    {
+      "id": "starter",
+      "name": "Starter Pack",
+      "price": 0.1,
+      "description": "Perfect for small uploads"
+    },
+    {
+      "id": "basic",
+      "name": "Basic Pack",
+      "price": 0.5,
+      "description": "Great for regular users"
+    },
+    {
+      "id": "standard",
+      "name": "Standard Pack",
+      "price": 1.0,
+      "description": "Best value for frequent uploads"
+    },
+    {
+      "id": "premium",
+      "name": "Premium Pack",
+      "price": 5.0,
+      "description": "For power users"
+    },
+    {
+      "id": "ultimate",
+      "name": "Ultimate Pack",
+      "price": 10.0,
+      "description": "Maximum value for heavy users"
+    }
+  ]
+}
+
